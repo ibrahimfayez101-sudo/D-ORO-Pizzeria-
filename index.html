@@ -4,20 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>D'ORO Pizzeria | دورو بيتزا على الحطب</title>
-<meta name="description" content="دورو بيتزا على الحطب: تصفح القائمة، أضف أصنافك للسلة وأرسل طلبك عبر واتساب. D'ORO wood-fired pizzeria in Saudi Arabia.">
+<meta name="description" content="دورو بيتزا على الحطب: بيتزا بعجينة طرية وفرن مشتعل. تصفّح القائمة، ابحث عن صنفك، أضفه للسلة وأرسل طلبك عبر واتساب. D'ORO wood-fired pizzeria in Saudi Arabia.">
+<meta name="theme-color" content="#1F3B22">
+<meta name="robots" content="index,follow">
+<meta property="og:site_name" content="D'ORO Pizzeria">
 <meta property="og:title" content="D'ORO Pizzeria | دورو بيتزا على الحطب">
-<meta property="og:description" content="لأجل فن البيتزا. اطلب الآن عبر واتساب.">
+<meta property="og:description" content="لأجل فن البيتزا — على الحطب، ساخنة من الفرن إلى طاولتك. اطلب الآن عبر واتساب.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="D'ORO Pizzeria | دورو بيتزا على الحطب">
+<meta name="twitter:description" content="لأجل فن البيتزا — على الحطب، ساخنة من الفرن إلى طاولتك. اطلب الآن عبر واتساب.">
+<meta name="twitter:image" content="assets/img/og.jpg">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" as="image" href="assets/img/pizzas/doro.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/amiri-arabic-700-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/cairo-arabic-400-normal.woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"D'ORO Pizzeria","servesCuisine":["Pizza","Italian"],"priceRange":"SAR 4-100","image":"assets/img/og.jpg","sameAs":["https://www.instagram.com/doropizzeria","https://www.tiktok.com/@doropizzeria"]}
+</script>
 </head>
 <body>
+<a class="skip" href="#menu" data-i="skip">تخطَّ إلى القائمة</a>
 <header class="hd"><div class="w">
 <a href="#top" aria-label="D'ORO Pizzeria"><img class="lg" src="assets/img/logo-cream.png" alt="D'ORO Pizzeria wood fired" width="85" height="48"></a>
-<button class="ib nav-toggle" id="navBtn" type="button" aria-label="Open navigation" aria-controls="siteNav" aria-expanded="false"><span aria-hidden="true">☰</span></button>
-<nav class="nv" id="siteNav"><a href="#menu" data-i="nMenu"></a><a href="#best" data-i="nBest"></a><a href="#how" data-i="nHow"></a><a href="#visit" data-i="nVisit"></a></nav>
-<button class="ib" id="lang" aria-label="Language"></button>
-<button class="ib" id="cartBtn"><span data-i="cart"></span><span class="cnt" id="cnt">0</span></button>
+<button class="ib nav-toggle" id="navBtn" type="button" aria-label="فتح قائمة التنقل" aria-controls="siteNav" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+<nav class="nv" id="siteNav" aria-label="التنقل الرئيسي">
+<a href="#menu" data-i="nMenu" data-sec="menu">القائمة</a><a href="#best" data-i="nBest" data-sec="best">الأكثر طلبًا</a><a href="#how" data-i="nHow" data-sec="how">كيف تطلب</a><a href="#visit" data-i="nVisit" data-sec="visit">زورونا</a>
+</nav>
+<button class="ib" id="lang" aria-label="Language">EN</button>
+<button class="ib cartBtn" id="cartBtn"><span data-i="cart">السلة</span><span class="cnt" id="cnt">0</span></button>
 </div></header>
 
 <main id="top">
@@ -25,54 +45,92 @@
 <span class="em" style="inset-inline-start:12%;animation-delay:0s"></span><span class="em" style="inset-inline-start:28%;animation-delay:2s"></span><span class="em" style="inset-inline-start:46%;animation-delay:4s"></span><span class="em" style="inset-inline-start:63%;animation-delay:1s"></span><span class="em" style="inset-inline-start:80%;animation-delay:3s"></span>
 <div class="w">
 <div>
-<span class="eb">Wood Fired Pizzeria</span>
-<h1 data-i="h1"></h1>
-<p class="lead" data-i="lead"></p>
-<div class="cta"><a class="btn" href="#menu" data-i="orderNow"></a><a class="btn o" href="#best" data-i="mostOrdered"></a></div>
-<div class="facts"><div><b>12</b><span data-i="f1"></span></div><div><b>56</b><span data-i="f2"></span></div><div><b>1</b><span data-i="f3"></span></div></div>
+<span class="eb pill"><span class="dot" aria-hidden="true"></span><span data-i="heroBadge">Wood Fired Pizzeria · فرن حطب</span></span>
+<h1 data-i="h1">لأجل فن البيتزا</h1>
+<p class="lead" data-i="lead">بيتزا على الحطب بعجينة طرية وفرن يشتعل، من القائمة إلى طاولتك. اختر، أضف، وأرسل طلبك عبر واتساب.</p>
+<div class="cta"><a class="btn" href="#menu" data-i="orderNow">اطلب الآن</a><a class="btn o" href="#best" data-i="mostOrdered">الأكثر طلبًا</a></div>
+<div class="chips" aria-hidden="false">
+<span class="chip" data-i="chip1">فرن حطب مشتعل</span><span class="chip" data-i="chip2">عجينة طرية على الحطب</span><span class="chip" data-i="chip3">طلب واتساب في دقيقة</span>
 </div>
-<div class="plate"><div class="ring"></div><img class="pz" src="assets/img/pizzas/doro.webp" alt="Doro pizza" width="560" height="560"><div class="badge"><small data-i="sig"></small><span id="bdgName"></span></div></div>
+<div class="facts"><div><b>12</b><span data-i="f1">نوع بيتزا على الحطب</span></div><div><b>56</b><span data-i="f2">ر.س — أقل سعر بيتزا</span></div><div><b>1</b><span data-i="f3">خطوة واحدة للطلب</span></div></div>
+</div>
+<div class="plate"><div class="ring"></div><img class="pz" src="assets/img/pizzas/doro.webp" alt="بيتزا دورو على الحطب" width="560" height="560" fetchpriority="high"><div class="badge"><small data-i="sig">من أشهر الأصناف</small><span id="bdgName">بيتزا دورو</span><span class="bdgCt" data-ctl="doro"><button class="add sm" data-add="doro" type="button">+ أضف</button></span></div></div>
 </div></section>
 <div class="mq" aria-hidden="true"><div id="mq"></div></div>
 
-<section class="s" id="best"><div class="w"><div class="feat">
-<img src="assets/img/dominica.jpg" alt="Dominica pizza" width="1000" height="1000">
-<div class="tx"><span class="eb" data-i="mostOrdered"></span><h2 id="domName"></h2><p id="domDesc"></p><div class="ft"><span class="pr big">68 <small data-i="sr"></small></span><span id="domAct" data-ctl="dominica"></span></div></div>
+<section class="s rv" id="best"><div class="w"><div class="feat">
+<picture>
+<source srcset="assets/img/dominica-sm.webp 560w, assets/img/dominica.webp 800w" sizes="(max-width:860px) 100vw, 50vw" type="image/webp">
+<img src="assets/img/dominica.jpg" alt="بيتزا دومينيكا" width="1000" height="1000" loading="lazy" decoding="async">
+</picture>
+<span class="featTag" data-i="mostOrdered">الأكثر طلبًا</span>
+<div class="tx"><span class="eb" data-i="mostOrdered">الأكثر طلبًا</span><h2 id="domName">دومينيكا</h2><p id="domDesc"></p><div class="ft"><span class="pr big">68 <small data-i="sr">ر.س</small></span><span id="domAct" data-ctl="dominica"></span></div></div>
 </div></div></section>
 
-<div class="tabs" id="tabs"><div class="w" id="tabsIn"></div></div>
-<section class="s" id="menu" style="padding-top:20px"><div class="w" id="menuIn"></div></section>
+<div class="tabs" id="tabs"><div class="w tabsW">
+<div class="tabsIn" id="tabsIn"></div>
+<label class="searchWrap">
+<svg class="searchIc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="searchIn" type="search" autocomplete="off" placeholder="ابحث عن صنف…">
+<button id="searchClear" type="button" aria-label="مسح البحث" hidden>✕</button>
+</label>
+</div></div>
+<section class="s" id="menu" style="padding-top:28px"><div class="w">
+<div class="ttl rv"><span class="eb" data-i="menuT">القائمة الكاملة</span><h2 data-i="menuH">اختر، أضف، واطلب</h2><p class="menuP" data-i="menuP">ابحث عن صنفك أو تصفّح الأقسام — كل الأسعار بالريال السعودي، والتأكيد عبر واتساب.</p><p class="searchCount" id="searchCount" hidden></p></div>
+<div id="menuIn"></div>
+<div class="noRes" id="noRes" hidden><p id="noResTx">لا نتائج مطابقة لبحثك.</p><button class="btn o2" id="noResBtn" type="button" data-i="clearSearch">مسح البحث</button></div>
+</div></section>
 
 <section class="s alt" id="how"><div class="w">
-<div class="ttl"><span class="eb" data-i="nHow"></span><h2 data-i="howT"></h2></div>
-<div class="steps"><div class="st"><i>1</i><h3 data-i="s1t"></h3><p data-i="s1p"></p></div><div class="st"><i>2</i><h3 data-i="s2t"></h3><p data-i="s2p"></p></div><div class="st"><i>3</i><h3 data-i="s3t"></h3><p data-i="s3p"></p></div></div>
+<div class="ttl rv"><span class="eb" data-i="nHow">كيف تطلب</span><h2 data-i="howT">من الشاشة إلى المائدة</h2></div>
+<div class="steps">
+<div class="st rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="10" r="1" fill="currentColor"/><circle cx="14.5" cy="14" r="1" fill="currentColor"/><circle cx="15" cy="8.5" r="1" fill="currentColor"/></svg><i>1</i><h3 data-i="s1t">اختر</h3><p data-i="s1p">تصفح القائمة وأضف ما تحب إلى السلة.</p></div>
+<div class="st rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4Z"/></svg><i>2</i><h3 data-i="s2t">أرسل</h3><p data-i="s2p">عبّئ بياناتك وأرسل الطلب عبر واتساب.</p></div>
+<div class="st rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 17a8 8 0 0 1 16 0"/><path d="M2 21h20"/><path d="M12 9V7"/><circle cx="12" cy="6" r="1" fill="currentColor"/><path d="M5 21a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2"/></svg><i>3</i><h3 data-i="s3t">استلم</h3><p data-i="s3p">نؤكد معك الطلب ويصلك ساخنًا أو تستلمه من المطعم.</p></div>
+</div>
 </div></section>
 
 <section class="s" id="visit"><div class="w">
-<div class="ttl"><span class="eb" data-i="nVisit"></span><h2 data-i="visitT"></h2></div>
+<div class="ttl rv"><span class="eb" data-i="nVisit">زورونا</span><h2 data-i="visitT">موعدنا معك</h2></div>
 <div class="info">
-<div class="ic"><b data-i="loc"></b><span data-i="locV"></span></div>
-<div class="ic"><b data-i="hrs"></b><span data-i="hrsV"></span></div>
-<div class="ic"><b data-i="soc"></b><a href="https://www.instagram.com/doropizzeria" target="_blank" rel="noopener">Instagram · @doropizzeria</a><a href="https://www.tiktok.com/@doropizzeria" target="_blank" rel="noopener">TikTok · @doropizzeria</a></div>
+<div class="ic rv"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span data-i="loc">الموقع</span></b><span data-i="locV">[العنوان والمدينة]</span></div>
+<div class="ic rv"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i="hrs">ساعات العمل</span></b><span data-i="hrsV">[ساعات العمل]</span></div>
+<div class="ic rv"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8.5A8 8 0 1 1 9 3.5c1 .5 2 .4 3 .4"/></svg><span data-i="soc">تابعنا</span></b><a href="https://www.instagram.com/doropizzeria" target="_blank" rel="noopener">Instagram · @doropizzeria</a><a href="https://www.tiktok.com/@doropizzeria" target="_blank" rel="noopener">TikTok · @doropizzeria</a></div>
 </div></div></section>
 </main>
 
-<footer><div class="w"><img src="assets/img/logo-cream.png" alt="D'ORO Pizzeria wood fired" width="123" height="70"><small>© 2026 D'ORO Pizzeria</small></div></footer>
+<footer><div class="w">
+<img src="assets/img/logo-cream.png" alt="D'ORO Pizzeria wood fired" width="123" height="70" loading="lazy">
+<nav class="fLinks" aria-label="روابط سريعة">
+<a href="#menu" data-i="nMenu">القائمة</a><a href="#best" data-i="nBest">الأكثر طلبًا</a><a href="#how" data-i="nHow">كيف تطلب</a><a href="#visit" data-i="nVisit">زورونا</a><a href="#top" data-i="backTop">العودة للأعلى ↑</a>
+</nav>
+<small>© <span id="yr">2026</span> D'ORO Pizzeria · <span data-i="rights">جميع الحقوق محفوظة</span></small>
+</div></footer>
 
-<div class="bar" id="bar"><button id="barBtn"><span><b id="barN">0</b> <span data-i="items"></span></span><span id="barT"></span></button></div>
+<a class="waF" id="waFloat" href="https://wa.me/" target="_blank" rel="noopener" aria-label="اطلب عبر واتساب">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+<span data-i="waShort">واتساب</span>
+</a>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastMsg"></span><button class="toastBtn" id="toastBtn" type="button" data-i="viewCart">عرض السلة</button></div>
+
+<noscript><div class="nojs">فعّل الجافاسكريبت لتصفح القائمة كاملة وإرسال طلبك أونلاين، أو تابعنا على إنستغرام @doropizzeria.</div></noscript>
+
+<div class="bar" id="bar"><button id="barBtn" type="button"><span><b id="barN">0</b> <span data-i="items">صنف</span></span><span id="barT"></span></button></div>
 <div class="ov" id="ov"></div>
-<aside class="dr" id="dr" aria-label="Cart">
-<div class="h"><h3 data-i="yourOrder"></h3><button class="ib" id="close" aria-label="Close">✕</button></div>
+<aside class="dr" id="dr" role="dialog" aria-modal="true" aria-label="طلبك" aria-hidden="true">
+<div class="h"><h3 data-i="yourOrder">طلبك</h3><button class="ib" id="close" type="button" aria-label="إغلاق">✕</button></div>
 <div class="b" id="lines"></div>
 <div class="f" id="ft">
-<div class="seg"><button id="tDel" class="on"></button><button id="tPick"></button></div>
-<label class="fld"><span data-i="name"></span><input id="fn" autocomplete="name"></label>
-<label class="fld"><span data-i="phone"></span><input id="fp" type="tel" inputmode="tel" autocomplete="tel"></label>
-<label class="fld" id="addrW"><span data-i="addr"></span><input id="fa" autocomplete="street-address"></label>
-<label class="fld"><span data-i="notes"></span><textarea id="fo"></textarea></label>
-<div class="tot"><span data-i="total"></span><span id="tot"></span></div>
-<small class="note" data-i="feeNote"></small>
-<button class="btn" id="send"></button>
+<div class="seg"><button id="tDel" class="on" type="button"></button><button id="tPick" type="button"></button></div>
+<label class="fld"><span data-i="name">الاسم</span><input id="fn" autocomplete="name"></label>
+<label class="fld"><span data-i="phone">رقم الجوال</span><input id="fp" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="formErr"></label>
+<label class="fld" id="addrW"><span data-i="addr">العنوان</span><input id="fa" autocomplete="street-address"></label>
+<label class="fld"><span data-i="notes">ملاحظات (اختياري)</span><textarea id="fo"></textarea></label>
+<p class="formErr" id="formErr" role="alert" hidden></p>
+<div class="tot"><span data-i="total">الإجمالي</span><span id="tot"></span></div>
+<small class="note" data-i="feeNote">الأسعار كما في القائمة. رسوم التوصيل إن وجدت نؤكدها عبر واتساب.</small>
+<button class="btn" id="send" type="button"></button>
 </div></aside>
 
 <script src="js/config.js"></script>
